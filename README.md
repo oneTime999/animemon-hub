@@ -1,6 +1,6 @@
 # Animemon
 
-Fã-site não oficial do jogo **ANIMEMON** : Animedex com onde pegar cada Animemon, mapas, guia de progressão, golpes, itens, tabela de tipos, chefes e raids, lojas, coleção pessoal e uma página de novidades.
+Site do jogo **ANIMEMON** : Animedex com onde pegar cada Animemon, mapas, guia de progressão, golpes, itens, tabela de tipos, chefes e raids, lojas, coleção pessoal e uma página de novidades.
 
 - 5 idiomas: português, inglês, espanhol, francês e alemão
 - Site estático em um único `index.html` (sem build)
