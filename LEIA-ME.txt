@@ -1,4 +1,4 @@
-ANIMEMON Hub
+Animemon
 =============
 Para publicar na Vercel: suba esta pasta inteira (index.html + pasta img/ quando existir).
 
